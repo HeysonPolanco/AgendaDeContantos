@@ -1,0 +1,49 @@
+/* style.css */
+
+.root {
+    -fx-font-family: "Arial";
+}
+
+.add-button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-padding: 8px 16px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.add-button:hover {
+    -fx-background-color: #45a049;
+}
+
+.delete-button {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 16px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.delete-button:hover {
+    -fx-background-color: #d40e00;
+}
+
+.contact-table {
+    -fx-background-color: #b4b4b4;
+    -fx-border-color: #000000;
+    -fx-border-width: 1px;
+}
+
+.contact-table .column-header-background {
+    -fx-background-color: #e0e0e0;
+}
+
+.contact-table .column-header {
+    -fx-font-weight: bold;
+}
+
+.contact-table .table-row-cell:selected {
+    -fx-background-color: #b0d8ff;
+}
